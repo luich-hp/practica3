@@ -4,7 +4,7 @@
 ## Práctica 3: Conflictos de fusión, stash y colaboración
 ---
 
-
+https://github.com/luich-hp/practica-git.git link del repositorio que se uso en la practica
 #### Parte A. Guardar cambios a medias con stash
 - Primero entramos a nuestra carpeta creada en la practica pasada y seleccionamos la rama de master, actualizamos nuestro repositorio y consultamos el status
 ![img1](image.png)
