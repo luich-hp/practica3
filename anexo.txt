@@ -1,0 +1,17 @@
+Práctica 3: Conflictos de fusión, stash y colaboración
+
+¿Que es git stash? 
+nos permite guardar cambios sin hacer commit, sirve para para pusar un trabajo y retomarlo despues
+"git stash push -m "mensaje""
+
+¿Que es un Conflicto de fusion?
+es cuando dos ramas modifican la misma linea de un archivo donde git no sabra cual version conservar
+
+¿Que es Pull request(PR)?
+Es cuando se realiza una peticion para que el dueñi del proyecto revise los cambios y sean integrados
+
+¿Que es un Tag?
+es una marca que identifica una version importante del proyecto
+
+¿Qué es un Fork?
+Es una copia personal de un proyecto ajeno en github
